@@ -2,6 +2,16 @@
 
 A companion add-on for the board game **Mr. Jack** (London, revised edition), made for [TableTop Beamer](https://github.com/McFredward/TableTop-Beamer) 2.4 or later. You track the characters from the dashboard, and the projector shows on the real board what they can do. No camera is needed.
 
+> **Status:** tested from the dashboard on a PC only. It has not been tested yet with a real projector on the physical board.
+
+## Install
+
+In TableTop Beamer, open **Settings → Add-ons**, add this repository as a custom GitHub add-on, then restart if asked:
+
+```
+https://github.com/bbosson/ttb-mr-jack
+```
+
 ## What it projects
 
 - **Reachable cells:** yellow footprints, sewers included.
