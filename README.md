@@ -48,3 +48,9 @@ To run the add-on checks, from a TableTop Beamer folder where the add-on is inst
 ```
 node scripts/validate-addon.mjs extensions/mr-jack
 ```
+
+## License
+
+Copyright (C) 2026 bbosson. The code and drawings of this add-on are under the [GNU General Public License v3.0](LICENSE).
+
+This is an unofficial fan project. The game Mr. Jack, its name and its artwork belong to their respective owners and are not covered by this license.
