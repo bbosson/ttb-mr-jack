@@ -15,8 +15,14 @@
   gap: 6px;
 }
 
-.ttb-addon-mr-jack .mr-jack-characters button {
-  border-left: 4px solid var(--ttb-toggle-color);
+.ttb-addon-mr-jack .mr-jack-characters button::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  margin-right: 7px;
+  display: inline-block;
+  border-radius: 50%;
+  background: var(--ttb-toggle-color);
 }
 
 .ttb-addon-mr-jack .mr-jack-lantern {

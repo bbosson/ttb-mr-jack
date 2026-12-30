@@ -205,6 +205,15 @@ export async function mount(sdk) {
     else if (state.selected && CELLS.get(cell).passable) send("place", { character: state.selected, cell });
   });
 
+  // TableTop Beamer plays its own room animation when a cell is clicked (SDK 1.1.0).
+  // `onTap` listens to pointer events, so holding back the click leaves it alone.
+  const stage = document.getElementById("stage");
+  const holdRoomClick = event => {
+    if (event.target.closest?.("[data-room-id]")) event.stopPropagation();
+  };
+  stage?.addEventListener("click", holdRoomClick, true);
+  sdk.onCleanup(() => stage?.removeEventListener("click", holdRoomClick, true));
+
   registerScene(sdk);
   sdk.state.onChange((_, boardState) => {
     const next = restoreState(boardState.mrJack);
