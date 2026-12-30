@@ -67,7 +67,7 @@ async function handleBoardImage(req, res, { storage }) {
 export default defineAddon({
   id: "mr-jack",
   name: "Mr. Jack",
-  version: "1.0.0",
+  version: "1.0.1",
   category: "boardgame",
   description: "Moves, sewers, lighting, witnesses and escapes for Mr. Jack (London, revised edition).",
   board: {

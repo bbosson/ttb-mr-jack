@@ -172,10 +172,9 @@ export async function mount(sdk) {
     try {
       const res = await sdk.apiFetch(IMAGE_ROUTE, request);
       if (!res.ok) throw new Error((await res.json()).error);
-      customImage = request.method === "POST";
-      error.textContent = "";
-      await sdk.surface.refresh({ reloadImage: true });
-      render();
+      // `sdk.surface.refresh` ends on the same image address, for which Firefox keeps
+      // showing the previous picture. A reload is safe: the server holds the game.
+      window.location.reload();
     } catch (err) {
       error.textContent = t.error({ message: err.message });
     }
