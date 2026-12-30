@@ -1,0 +1,31 @@
+.ttb-addon-mr-jack {
+  display: grid;
+  gap: 10px;
+}
+
+.ttb-addon-mr-jack h4 {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--c-text);
+}
+
+.ttb-addon-mr-jack .mr-jack-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ttb-addon-mr-jack .mr-jack-characters button {
+  border-left: 4px solid var(--ttb-toggle-color);
+}
+
+.ttb-addon-mr-jack .mr-jack-lantern {
+  display: grid;
+  grid-template-columns: repeat(3, 56px);
+}
+
+.ttb-addon-mr-jack .mr-jack-lantern button {
+  justify-content: center;
+  min-height: 44px;
+  font-size: 20px;
+}

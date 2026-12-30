@@ -1,0 +1,8 @@
+{
+  "name": "ttb-mr-jack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mr. Jack (London, revised edition) companion add-on for TableTop Beamer.",
+  "scripts": { "test": "node --test" }
+}
